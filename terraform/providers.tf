@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "google" {
-  credentials = file("../../../imat-td-2026-202309778-011283081beb.json")
+  credentials = file("../../imat-td-2026-202309778-011283081beb.json")
 
   project = var.gcp-project
   region  = var.gcp-region
