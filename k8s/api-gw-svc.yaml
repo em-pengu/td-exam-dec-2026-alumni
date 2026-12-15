@@ -10,5 +10,5 @@ spec:
     app: api-gw
   ports:
     - name: http
-      port: [placeholder]
-      targetPort: [placeholder]
+      port: 8080
+      targetPort: 8080
